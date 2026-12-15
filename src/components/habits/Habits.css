@@ -1,0 +1,233 @@
+.habits-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.habit-editor-card {
+  padding: 22px 24px;
+  background: linear-gradient(145deg, #F3ECF9 0%, #FFFCFF 55%, #EFF6EE 100%);
+  border-color: var(--lavender-primary);
+}
+
+.habit-editor-header {
+  margin-bottom: 16px;
+}
+
+.habit-editor-title {
+  font-family: var(--font-editorial);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.habit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.habit-form-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 16px;
+}
+
+.category-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.category-chip {
+  padding: 3px 10px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  border-radius: var(--radius-pill);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.category-chip:hover {
+  border-color: var(--lavender-primary);
+  background: var(--lavender-light);
+  color: var(--text-primary);
+}
+
+.category-chip.selected {
+  background: var(--lavender-surface);
+  border-color: var(--lavender-deep);
+  color: var(--lavender-ink);
+}
+
+.habit-schedule-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.schedule-type-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.schedule-pill {
+  padding: 7px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+
+.schedule-pill:hover {
+  border-color: var(--lavender-primary);
+  color: var(--text-primary);
+}
+
+.schedule-pill.active {
+  background: var(--lavender-surface);
+  border-color: var(--lavender-deep);
+  color: var(--lavender-ink);
+  font-weight: 600;
+}
+
+.weekday-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.weekday-btn {
+  min-width: 48px;
+  padding: 7px 10px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-align: center;
+  transition: all var(--transition-fast);
+}
+
+.weekday-btn:hover {
+  border-color: var(--sage-border);
+  color: var(--text-primary);
+}
+
+.weekday-btn.selected {
+  background: var(--sage-surface);
+  border-color: var(--sage-deep);
+  color: var(--sage-ink);
+  font-weight: 600;
+}
+
+.form-error-msg {
+  color: var(--cherry-ink);
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+.habit-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.habits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.habit-row-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 18px;
+  background: linear-gradient(90deg, rgba(247, 243, 250, 0.7) 0%, #FFFCFF 45%);
+}
+
+.habit-row-card.completed {
+  border-color: var(--sage-border);
+  background: linear-gradient(90deg, var(--sage-surface) 0%, #F7FAF6 55%, #FFFCFF 100%);
+}
+
+.habit-row-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  flex: 1;
+}
+
+.habit-rest-dot {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  border-radius: 6px;
+  border: 1.5px dashed var(--lavender-muted);
+  background: var(--bg-input);
+  display: inline-block;
+}
+
+.habit-row-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.habit-row-title-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.habit-row-name {
+  font-size: 0.975rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.habit-row-name.done {
+  color: var(--sage-ink);
+}
+
+.habit-row-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.habit-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.habits-footnote {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  font-size: 0.81rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 720px) {
+  .habit-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
